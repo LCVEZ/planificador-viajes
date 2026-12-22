@@ -2,6 +2,8 @@
 
 Itinerario por días con control de presupuesto. Se instala en el teléfono y funciona sin conexión.
 
+Pruébalo: https://planificador-viajes-lcvez.vercel.app
+
 ![Vista del itinerario](assets/captura.png)
 
 ## Qué hace
