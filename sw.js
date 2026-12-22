@@ -1,5 +1,5 @@
 // Red primero, para no servir versiones viejas. La copia local se usa sin conexión.
-const CACHE = 'planificador-v1';
+const CACHE = 'planificador-v2';
 const ARCHIVOS = [
   './',
   'css/estilos.css',
@@ -8,6 +8,7 @@ const ARCHIVOS = [
   'js/calendario.js',
   'js/almacen.js',
   'js/ejemplo.js',
+  'assets/azulejo.svg',
   'assets/icono.svg',
   'manifest.webmanifest',
 ];
