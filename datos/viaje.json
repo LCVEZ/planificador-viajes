@@ -1,0 +1,133 @@
+{
+  "hoy": 3,
+  "itinerario": [
+    { "dia": 0, "ciudad": "madrid", "titulo": "Llegada a Madrid", "tipo": "vuelo", "nota": "" },
+    { "dia": 1, "ciudad": "toledo", "titulo": "Excursión a Toledo", "tipo": "excursion", "nota": "" },
+    { "dia": 2, "ciudad": "segovia", "titulo": "Excursión a Segovia", "tipo": "excursion", "nota": "" },
+    { "dia": 3, "ciudad": "madrid", "titulo": "Museo del Prado y Retiro", "tipo": "evento", "nota": "" },
+    { "dia": 4, "ciudad": "roma", "titulo": "Vuelo a Roma", "tipo": "vuelo", "nota": "" },
+    { "dia": 5, "ciudad": "roma", "titulo": "Coliseo y Foro Romano", "tipo": "evento", "nota": "" },
+    { "dia": 6, "ciudad": "roma", "titulo": "Museos Vaticanos", "tipo": "evento", "nota": "" },
+    { "dia": 7, "ciudad": "barcelona", "titulo": "Vuelo a Barcelona", "tipo": "vuelo", "nota": "" },
+    { "dia": 8, "ciudad": "barcelona", "titulo": "Sagrada Família", "tipo": "evento", "nota": "" },
+    { "dia": 9, "ciudad": "barcelona", "titulo": "Barrio Gótico y Montjuïc", "tipo": "ciudad", "nota": "" },
+    { "dia": 10, "ciudad": "barcelona", "titulo": "Día libre", "tipo": "ciudad", "nota": "" },
+    { "dia": 11, "ciudad": null, "titulo": "Regreso a Lisboa", "tipo": "vuelo", "nota": "" }
+  ],
+  "vuelos": [
+    {
+      "id": "ej101", "numero": "EJ 101", "aerolinea": "Aerolínea de ejemplo", "codigo": "EJMPL1", "asientos": "14A y 14B",
+      "desde": { "iata": "LIS", "ciudad": "Lisboa", "terminal": "T1", "tz": "Europe/Lisbon" },
+      "hasta": { "iata": "MAD", "ciudad": "Madrid", "terminal": "T4", "tz": "Europe/Madrid" },
+      "salida": { "dia": 0, "hora": "09:15" }, "llegada": { "dia": 0, "hora": "11:35" },
+      "presentarse_min": 120, "checkin_min": 60, "abordaje_min": 40, "puerta_min": 15,
+      "equipaje": ["Bodega: 1 maleta de 23 kg por persona", "Mano: 1 pieza de 8 kg"],
+      "reglas": ["El mostrador cierra 60 minutos antes de la salida."], "enlaces": []
+    },
+    {
+      "id": "ej204", "numero": "EJ 204", "aerolinea": "Aerolínea de ejemplo", "codigo": "EJMPL1", "asientos": "9C y 9D",
+      "desde": { "iata": "MAD", "ciudad": "Madrid", "terminal": "T4", "tz": "Europe/Madrid" },
+      "hasta": { "iata": "FCO", "ciudad": "Roma", "terminal": "T3", "tz": "Europe/Rome" },
+      "salida": { "dia": 4, "hora": "10:20" }, "llegada": { "dia": 4, "hora": "12:50" },
+      "presentarse_min": 120, "checkin_min": 60, "abordaje_min": 40, "puerta_min": 15,
+      "equipaje": ["Bodega: 1 maleta de 23 kg por persona", "Mano: 1 pieza de 8 kg", "Líquidos de hasta 100 ml en bolsa transparente"],
+      "reglas": ["El mostrador cierra 60 minutos antes de la salida.", "La tarjeta de embarque se descarga desde 48 horas antes."], "enlaces": []
+    },
+    {
+      "id": "ej318", "numero": "EJ 318", "aerolinea": "Aerolínea de ejemplo", "codigo": "EJMPL1", "asientos": "22E y 22F",
+      "desde": { "iata": "FCO", "ciudad": "Roma", "terminal": "T3", "tz": "Europe/Rome" },
+      "hasta": { "iata": "BCN", "ciudad": "Barcelona", "terminal": "T1", "tz": "Europe/Madrid" },
+      "salida": { "dia": 7, "hora": "15:40" }, "llegada": { "dia": 7, "hora": "17:35" },
+      "presentarse_min": 120, "checkin_min": 60, "abordaje_min": 40, "puerta_min": 15,
+      "equipaje": ["Bodega: 1 maleta de 23 kg por persona", "Mano: 1 pieza de 8 kg"],
+      "reglas": ["El mostrador cierra 60 minutos antes de la salida."], "enlaces": []
+    },
+    {
+      "id": "ej426", "numero": "EJ 426", "aerolinea": "Aerolínea de ejemplo", "codigo": "EJMPL1", "asientos": "14A y 14B",
+      "desde": { "iata": "BCN", "ciudad": "Barcelona", "terminal": "T1", "tz": "Europe/Madrid" },
+      "hasta": { "iata": "LIS", "ciudad": "Lisboa", "terminal": "T1", "tz": "Europe/Lisbon" },
+      "salida": { "dia": 11, "hora": "18:05" }, "llegada": { "dia": 11, "hora": "19:10" },
+      "presentarse_min": 120, "checkin_min": 60, "abordaje_min": 40, "puerta_min": 15,
+      "equipaje": ["Bodega: 1 maleta de 23 kg por persona", "Mano: 1 pieza de 8 kg"],
+      "reglas": ["El mostrador cierra 60 minutos antes de la salida."], "enlaces": []
+    }
+  ],
+  "tramos": [
+    { "id": "t-hotel-madrid", "dia": 0, "hora": "15:00", "titulo": "Entrada al Hotel Ejemplo Centro", "detalle": "Recepción abierta las 24 horas.", "doc": "Hotel Ejemplo Centro", "tipo": "hotel" },
+    { "id": "t-toledo", "dia": 1, "hora": "09:20", "llega": "09:53", "titulo": "Tren a Toledo", "detalle": "Sale de Puerta de Atocha.", "doc": "Tren a Toledo", "tipo": "transporte" },
+    { "id": "t-toledo-v", "dia": 1, "hora": "18:25", "llega": "18:58", "titulo": "Tren a Madrid", "detalle": "Sale de la estación de Toledo.", "doc": "Tren a Toledo", "tipo": "transporte" },
+    { "id": "t-segovia", "dia": 2, "hora": "10:15", "llega": "10:43", "titulo": "Tren a Segovia", "detalle": "Sale de Chamartín.", "tipo": "transporte" },
+    { "id": "t-segovia-v", "dia": 2, "hora": "19:05", "llega": "19:33", "titulo": "Tren a Madrid", "detalle": "Sale de Segovia-Guiomar.", "tipo": "transporte" },
+    { "id": "t-prado", "dia": 3, "hora": "11:00", "titulo": "Museo del Prado", "detalle": "Entrada por la puerta de Jerónimos.", "doc": "Museo del Prado", "tipo": "evento" },
+    { "id": "t-flamenco", "dia": 3, "hora": "20:30", "titulo": "Noche de flamenco", "detalle": "Llegar 15 minutos antes.", "tipo": "evento" },
+    { "id": "t-hotel-roma", "dia": 4, "hora": "15:00", "titulo": "Entrada a la Pensione Esempio", "detalle": "Avisar la hora de llegada.", "tipo": "hotel" },
+    { "id": "t-coliseo", "dia": 5, "hora": "10:30", "titulo": "Coliseo y Foro Romano", "detalle": "El mismo billete vale para los dos.", "tipo": "evento" },
+    { "id": "t-vaticano", "dia": 6, "hora": "09:00", "titulo": "Museos Vaticanos", "detalle": "Hombros y rodillas cubiertos.", "tipo": "evento" },
+    { "id": "t-hotel-bcn", "dia": 7, "hora": "19:00", "titulo": "Entrada al Hostal Exemple", "detalle": "Recepción hasta las 23:00.", "tipo": "hotel" },
+    { "id": "t-sagrada", "dia": 8, "hora": "11:15", "titulo": "Sagrada Família", "detalle": "Subida a la torre del Nacimiento incluida.", "tipo": "evento" }
+  ],
+  "estancias": [
+    { "desde": 0, "hasta": 4, "ciudad": "Madrid", "nombre": "Hotel Ejemplo Centro", "direccion": "Barrio de las Letras, Madrid", "entrada": "Desde las 15:00", "salida": "Hasta las 12:00", "habitacion": "Doble con desayuno", "reserva": "EJ-4401", "pagado": 412, "por_pagar": 0, "condiciones": "Cancelación gratuita hasta 48 horas antes.", "nota": "Guardan las maletas el día de salida." },
+    { "desde": 4, "hasta": 7, "ciudad": "Roma", "nombre": "Pensione Esempio", "direccion": "Rione Monti, Roma", "entrada": "Desde las 14:00", "salida": "Hasta las 10:30", "habitacion": "Doble", "reserva": "EJ-7718", "pagado": 285, "por_pagar": 36, "por_pagar_nota": "La tasa turística se paga en efectivo al llegar.", "condiciones": "No reembolsable." },
+    { "desde": 7, "hasta": 11, "ciudad": "Barcelona", "nombre": "Hostal Exemple", "direccion": "El Born, Barcelona", "entrada": "Desde las 15:00", "salida": "Hasta las 11:00", "habitacion": "Doble con balcón", "reserva": "EJ-2093", "pagado": 468, "por_pagar": 0, "condiciones": "Cancelación gratuita hasta 24 horas antes." }
+  ],
+  "pendientes": [
+    { "id": "p-embarque", "texto": "Descargar las tarjetas de embarque del vuelo a Roma", "dia": 3, "urgente": true },
+    { "id": "p-tasa", "texto": "Llevar 36 € en efectivo para la tasa turística de Roma", "dia": 4 },
+    { "id": "p-tbilletes", "texto": "Comprar los billetes de metro de Barcelona", "dia": 7 },
+    { "id": "p-mesa", "texto": "Reservar mesa para la última noche", "dia": 9 },
+    { "id": "p-esim", "texto": "Activar los datos móviles para Europa", "dia": 0 }
+  ],
+  "eventos": [
+    { "id": "ev-flamenco", "ciudad": "madrid", "titulo": "Noche de flamenco", "categoria": "música", "dia": 3, "hora": "20:30", "lugar": "Tablao de ejemplo", "lat": 40.4138, "lng": -3.7077, "gratis": false, "precio_desde_eur": 32, "del_itinerario": true },
+    { "id": "ev-retiro", "ciudad": "madrid", "titulo": "Concierto de la banda en el Retiro", "categoria": "música", "dia": 3, "hora": "12:00", "lugar": "Templete del Retiro", "lat": 40.4193, "lng": -3.6845, "gratis": true },
+    { "id": "ev-libros", "ciudad": "madrid", "titulo": "Feria de libros de ocasión", "categoria": "feria", "dia": 0, "fin": 3, "hora": "10:00", "lugar": "Cuesta de Moyano", "lat": 40.4085, "lng": -3.6896, "gratis": true },
+    { "id": "ev-organo", "ciudad": "roma", "titulo": "Concierto de órgano", "categoria": "música", "dia": 4, "hora": "19:00", "lugar": "Trastevere", "lat": 41.8895, "lng": 12.4697, "gratis": true },
+    { "id": "ev-cine", "ciudad": "roma", "titulo": "Cine italiano con subtítulos", "categoria": "cine", "dia": 5, "hora": "21:00", "lugar": "Rione Monti", "lat": 41.8953, "lng": 12.4926, "gratis": false, "precio_desde_eur": 7 },
+    { "id": "ev-tejados", "ciudad": "barcelona", "titulo": "Jazz en la azotea", "categoria": "música", "dia": 8, "hora": "20:00", "lugar": "Eixample", "lat": 41.3917, "lng": 2.1649, "gratis": false, "precio_desde_eur": 24 },
+    { "id": "ev-castellers", "ciudad": "barcelona", "titulo": "Ensayo abierto de castellers", "categoria": "tradición", "dia": 9, "hora": "19:30", "lugar": "Ciutat Vella", "lat": 41.3831, "lng": 2.1769, "gratis": true },
+    { "id": "ev-diseno", "ciudad": "barcelona", "titulo": "Mercado de diseño local", "categoria": "feria", "dia": 9, "fin": 10, "hora": "11:00", "lugar": "Poblenou", "lat": 41.4031, "lng": 2.1996, "gratis": true }
+  ],
+  "colecciones": {
+    "gastos": [
+      { "id": "g-01", "dia": 0, "tipo": "alojamiento", "pago": "yo", "monto": 412, "ciudad": "madrid", "descripcion": "Hotel en Madrid, 4 noches" },
+      { "id": "g-02", "dia": 0, "tipo": "transporte", "pago": "otro", "monto": 33, "ciudad": "madrid", "descripcion": "Taxi del aeropuerto" },
+      { "id": "g-03", "dia": 0, "tipo": "comida", "pago": "yo", "monto": 28.5, "ciudad": "madrid", "descripcion": "Tapas en La Latina" },
+      { "id": "g-04", "dia": 1, "tipo": "transporte", "pago": "otro", "monto": 55.6, "ciudad": "toledo", "descripcion": "Tren a Toledo, ida y vuelta" },
+      { "id": "g-05", "dia": 1, "tipo": "entradas", "pago": "yo", "monto": 24, "ciudad": "toledo", "descripcion": "Catedral de Toledo" },
+      { "id": "g-06", "dia": 1, "tipo": "comida", "pago": "otro", "monto": 31, "ciudad": "toledo", "descripcion": "Menú del día" },
+      { "id": "g-07", "dia": 1, "tipo": "compras", "pago": "yo", "monto": 18, "ciudad": "toledo", "descripcion": "Mazapán para llevar" },
+      { "id": "g-08", "dia": 2, "tipo": "transporte", "pago": "yo", "monto": 51.8, "ciudad": "segovia", "descripcion": "Tren a Segovia, ida y vuelta" },
+      { "id": "g-09", "dia": 2, "tipo": "entradas", "pago": "otro", "monto": 14, "ciudad": "segovia", "descripcion": "Alcázar" },
+      { "id": "g-10", "dia": 2, "tipo": "comida", "pago": "otro", "monto": 46.2, "ciudad": "segovia", "descripcion": "Almuerzo junto al acueducto", "documento_id": "d-factura" },
+      { "id": "g-11", "dia": 3, "tipo": "entradas", "pago": "yo", "monto": 30, "ciudad": "madrid", "descripcion": "Museo del Prado" },
+      { "id": "g-12", "dia": 3, "tipo": "comida", "pago": "otro", "monto": 11.4, "ciudad": "madrid", "descripcion": "Chocolate con churros" }
+    ],
+    "documentos": [
+      { "id": "d-embarque", "dia": 4, "grupo": "vuelos", "persona": "ambos", "titulo": "Tarjeta de embarque EJMPL1, Madrid a Roma", "archivo": "embarque", "nota": "Puerta por confirmar en pantalla." },
+      { "id": "d-hotel", "dia": 0, "grupo": "hoteles", "persona": "ambos", "titulo": "Reserva Hotel Ejemplo Centro", "archivo": "hotel", "nota": "Reserva EJ-4401." },
+      { "id": "d-tren", "dia": 1, "grupo": "trenes", "persona": "ambos", "titulo": "Tren a Toledo, ida y vuelta", "archivo": "tren", "nota": "" },
+      { "id": "d-prado", "dia": 3, "grupo": "entradas", "persona": "ambos", "titulo": "Entrada Museo del Prado", "archivo": "museo", "nota": "Mostrar el código en la puerta de Jerónimos." },
+      { "id": "d-seguro", "dia": 0, "grupo": "seguros", "persona": "ambos", "titulo": "Seguro de viaje", "archivo": "seguro", "nota": "Póliza de ejemplo." },
+      { "id": "d-factura", "dia": 2, "grupo": "facturas", "persona": "otro", "titulo": "Factura: Almuerzo junto al acueducto", "archivo": "factura", "nota": "", "gasto_id": "g-10" }
+    ],
+    "notas": [
+      { "id": "n-1", "dia": 0, "ciudad": "madrid", "titulo": "Wifi del hotel", "texto": "Red: EjemploCentro\nClave en la tarjeta de la habitación.", "fijada": true },
+      { "id": "n-2", "dia": 1, "ciudad": "toledo", "titulo": "Volver con más tiempo", "texto": "El mirador del Valle al atardecer vale el paseo. Llevar abrigo, corre viento." },
+      { "id": "n-3", "dia": 3, "ciudad": "madrid", "titulo": "Prado en dos horas", "texto": "Las Meninas, El jardín de las delicias, La familia de Carlos IV y las Pinturas negras." }
+    ],
+    "lista": [
+      { "id": "toledo-catedral-primada", "hecho": true },
+      { "id": "toledo-mirador-del-valle", "hecho": true },
+      { "id": "segovia-acueducto", "hecho": true },
+      { "id": "segovia-alcazar", "hecho": true },
+      { "id": "madrid-plaza-mayor", "hecho": true },
+      { "id": "madrid-puerta-del-sol", "hecho": true },
+      { "id": "p-esim", "hecho": true }
+    ],
+    "lugares": [],
+    "eventos": [],
+    "ajustes": [],
+    "destinos": []
+  }
+}

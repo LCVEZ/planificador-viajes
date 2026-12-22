@@ -1,0 +1,32 @@
+[
+  {
+    "ciudad": "madrid",
+    "autor": "Tim Adams",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg"
+  },
+  {
+    "ciudad": "toledo",
+    "autor": "Fernando",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:FP_Toledo_Alcazar_2025_-_Views.jpg"
+  },
+  {
+    "ciudad": "segovia",
+    "autor": "Bernard Gagnon",
+    "licencia": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_02.jpg"
+  },
+  {
+    "ciudad": "roma",
+    "autor": "European Parliament",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Europe_Day_2024_-_53718129954.jpg"
+  },
+  {
+    "ciudad": "barcelona",
+    "autor": "Canaan",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:SF_octubre_26.jpg"
+  }
+]
