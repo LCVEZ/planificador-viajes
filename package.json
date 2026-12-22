@@ -1,17 +1,24 @@
 {
   "name": "planificador-viajes",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
+    "dev": "node herramientas/dev.mjs",
+    "build": "node herramientas/construir.mjs",
+    "lint": "eslint .",
     "test": "node --test",
-    "format": "prettier --write .",
-    "check": "prettier --check . && node --test"
+    "check": "eslint . && node --test && node herramientas/construir.mjs"
   },
   "devDependencies": {
-    "prettier": "^3.6.2"
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "leaflet": "^1.9.4",
+    "pdfjs-dist": "^4.10.38"
   }
 }

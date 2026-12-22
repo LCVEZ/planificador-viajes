@@ -1,8 +1,0 @@
-node_modules
-tests
-.github
-package.json
-package-lock.json
-.prettier*
-.editorconfig
-README.md
